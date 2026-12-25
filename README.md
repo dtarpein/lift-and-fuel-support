@@ -1,2 +1,3 @@
-# lift-and-fuel-support
-Support and privacy policy for Lift &amp; Fuel for Life
+# Lift n Fuel support
+
+Support and privacy pages for the Lift n Fuel iPhone app.
